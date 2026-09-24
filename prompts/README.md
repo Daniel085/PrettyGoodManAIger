@@ -44,6 +44,14 @@ who needs attention, managing-up moves, decisions due for revisit, blind-spot pa
 ruthless top-3 for next week. The home for the ~20-min Friday ritual; surfaces what the other prompts
 need you to act on.
 
+## The periodic AI-leverage audit
+| Prompt | Input | Output |
+|--------|-------|--------|
+| `ai-leverage-audit.md` | memory + daily notes + task board + prior audits | dated audit: AI moves for your week, product, and market |
+
+Monthly or quarterly. Three lenses — your working week, your product through your customers' eyes, the
+capability frontier vs. your problem space. Grounded or gone: no generic AI filler.
+
 ## Compounding into your own playbooks
 | Prompt | Input | Output |
 |--------|-------|--------|

@@ -81,7 +81,7 @@ feedback loop is what "gets smarter as you lead" actually means. Full detail in
 ## What's in the box
 
 ```
-.claude/skills/   11 slash-command skills (auto-discovered) — see docs/SKILLS.md
+.claude/skills/   12 slash-command skills (auto-discovered) — see docs/SKILLS.md
 templates/        schemas: memory, task-board, scratchpad, accomplishments, daily/meeting notes,
                   + person/boss/decision/playbook dossiers — copied into your working copy
 playbooks/        reusable management plays (seeded frameworks + your own, over time)

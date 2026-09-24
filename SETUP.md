@@ -47,6 +47,7 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 │   ├── prep-1on1, prep-boss-1on1            (managing down / up)
 │   ├── capture-decision, reflect-on-decisions
 │   ├── build-boss-profile, extract-playbooks   (occasional deep builds)
+│   ├── ai-leverage-audit                       (periodic: where AI raises your leverage)
 │   └── weekly-digest
 ├── prompts/                         ← same logic as skills, as plain prompts (model-agnostic, P6)
 ├── templates/                       ← schemas copied into your working copy
@@ -71,6 +72,9 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 - **On demand:** `/prep-1on1`, `/prep-boss-1on1` before meetings; `/capture-decision` after a hard call.
 - **Weekly:** `/weekly-digest` — the Leadership Weather Report across everything.
 - **Quarterly:** `/reflect-on-decisions` — grade your judgment; `/extract-playbooks` to codify your moves.
+- **Monthly or quarterly:** `/ai-leverage-audit` — where AI could raise your leverage: your own working
+  week, your product's customer experience, and the capability frontier vs. your problem space. Writes
+  dated notes to `Audits/` in your working copy.
 - **Occasionally:** `/build-boss-profile` — a deep boss-dossier build from email/Slack (new boss, or a
   refresh). Routine boss updates already happen via `/sync`.
 

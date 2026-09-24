@@ -1,11 +1,12 @@
 # Skills Reference
 
-The 11 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
+The 12 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
 `.claude/skills/` and invoked as slash commands (`/start`, `/prep-1on1`, …). Each also has a
 plain-prompt twin in `prompts/` for use in any LLM without the skills runtime (principle P6).
 
 Skills fall into five groups: the **daily rituals** (the heartbeat), **managing down**, **managing up**,
-**reflection**, and **synthesis** — plus a couple of **occasional** deep-build skills.
+**reflection**, and **synthesis** — plus the **occasional** deep-builds and a **periodic** AI-leverage
+audit.
 
 ## At a glance
 
@@ -22,6 +23,7 @@ Skills fall into five groups: the **daily rituals** (the heartbeat), **managing 
 | `/weekly-digest` | weekly | everything | a Leadership Weather Report + ruthless top-3 |
 | `/build-boss-profile` | occasionally | email/Slack with the boss | a deep boss dossier inferred from real history |
 | `/extract-playbooks` | occasionally | `decisions/`, `people/` | proposed personal playbooks (evidence-cited) |
+| `/ai-leverage-audit` | monthly/quarterly | memory, daily notes, task board, prior audits (+ web) | a dated audit: AI moves for your week, your product, your market |
 
 ---
 
@@ -115,6 +117,21 @@ Reads across memory, dossiers, decisions, daily notes, accomplishments, and the 
 for revisit, blind-spot patterns — including **untested reads**, judgments about people that have only
 ever been confirmed (P8) — and a ruthless top-3 for the week ahead. *Synthesizes and prioritizes — if
 everything's listed, nothing is surfaced.*
+
+---
+
+## Periodic — the AI-leverage audit
+
+### `/ai-leverage-audit` (monthly or quarterly)
+Audits where AI could raise your leverage, on three fronts: **your working week** (mines your daily
+notes and task board for recurring toil worth handing to AI — including to this kit itself), **your
+product through your customers' eyes** (steps AI could make vanish, moments it could make better, and
+the parts of the journey that stop making sense once AI is assumed), and **the capability frontier
+vs. your problem space** (what's newly possible that makes one of your problems suddenly cheap — or a
+differentiator suddenly table stakes; threats get equal billing). Writes a dated note to `Audits/`,
+reports deltas against the previous audit, and feeds top moves to the Task Board and your next
+`/prep-boss-1on1`. *Grounded or gone: every finding ties to your files, your product, or a cited,
+dated capability — no generic AI filler.*
 
 ---
 
