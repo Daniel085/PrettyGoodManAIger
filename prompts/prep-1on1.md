@@ -30,6 +30,8 @@ guess. Produce a tight brief I can read in 60 seconds.
 **Rules:**
 - Specific over generic. If the dossier is thin, a short honest brief beats padded advice.
 - Distinguish observed facts from hypotheses (the dossier tags these `[src: ...]`).
+- Standing characterological reads are hypotheses: present the strongest rival alongside, and offer
+  one question for this meeting that could disconfirm the read rather than confirm it.
 - Don't surface stale items already marked done/resolved.
 - End with the single most important thing to get right in this conversation.
 

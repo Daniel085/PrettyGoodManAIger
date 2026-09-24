@@ -43,7 +43,9 @@ For each report where something's up — surface it, don't list everyone:
 
 ### 5. Patterns & blind spots (the step-back)
 The synthesis a busy week hides: a theme across people, a recurring stakeholder tension, something I
-keep deferring, a place my own attention is lopsided. 1–3 observations, evidence-based.
+keep deferring, a place my own attention is lopsided. 1–3 observations, evidence-based. Include
+**untested reads**: any standing judgment about a person that has only ever collected confirming
+evidence — name it, its rival, and what counter-evidence would look like.
 
 ### 6. The week ahead — top 3
 The three things that most deserve my attention next week, in priority order, each with a concrete

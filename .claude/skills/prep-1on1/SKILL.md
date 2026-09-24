@@ -14,6 +14,11 @@ everything in what's recorded; flag guesses. (Full reference: `prompts/prep-1on1
 newer than the dossier's last update for mentions of them. Fresh signal often sits there before /sync
 files it (a recruiter ping, a visible win, new friction). Fold it into the brief, flagged `[unswept]`.
 
+**Standing reads are hypotheses, not verdicts (P8).** If the brief leans on a characterological read —
+especially a negative one — present it as the current hypothesis *alongside its strongest rival*, and
+give the user one question or observation for this meeting that could **disconfirm** it, not just
+confirm it. A wrong frame produces wrong moves; don't let the dossier's momentum decide the meeting.
+
 Produce a brief they can read in 60 seconds:
 1. **One-line read** — where this person is right now.
 2. **Open commitments (both directions)** — flag anything the user owes that's slipping. Never let a

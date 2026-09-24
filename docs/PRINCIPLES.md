@@ -105,6 +105,45 @@ Crucially, extraction is gated on data (a direct consequence of P2): it is built
 because a fabricated "personal" playbook is exactly the generic-advice failure this system exists to
 prevent.
 
+### P8. Rival the narrative — the dossier must resist becoming an echo chamber
+**The principle.** The most seductive failure mode of an AI that keeps your notes is not being wrong —
+it's *agreeing with you*. You form a read ("he's dismissive"), your captures start arriving pre-framed
+by it, the system files each one under the standing narrative, and the dossier grows more confident
+without the frame ever being questioned. Every entry can satisfy P3 — accurately observed, honestly
+cited — and the *interpretation* can still be wrong, because confirmation bias operates at the level of
+the frame, not the fact. Evidence has diagnostic value only insofar as it discriminates *between* rival
+explanations (Heuer's Analysis of Competing Hypotheses); evidence that fits your favored reading is
+nearly worthless when it fits the rivals just as well. And the missing rival is usually situational:
+we habitually over-explain other people's behavior by character and under-explain it by circumstance
+(the fundamental attribution error).
+
+**The founding case (real early use, anonymized).** A stakeholder was read as *dismissive*. Captures
+kept fitting the label. Pressed against rivals, the evidence supported a different frame: he wasn't
+dismissive of people or their work — he **makes decisions early, before all the information is in**.
+The reframe changed the move entirely: not "cope with a dismissive person" but "get your information
+to him before he decides." A trait read had produced resentment; a behavior read produced a timing
+strategy. Better frames produce better moves — and the system only got there because "what else would
+explain this?" finally got asked. This principle makes that question structural instead of lucky.
+
+**Mechanisms — the burden is on the AI, never on capture (P1 holds).** The user still scribbles
+verdicts in the scratchpad ("marco dismissive again"); the discipline happens at filing and prep time:
+1. **Behavior before attribution.** What happened is the fact ("cut the review to 10 minutes; the
+   decision was already made when we walked in"); the trait label is a hypothesis. Trait words —
+   dismissive, difficult, political, checked out — never enter Compiled Truth as facts.
+2. **Every characterological read carries a named rival.** "Dismissive of the work" vs. "decides
+   before input arrives" vs. "was underwater that quarter" — plus what evidence would separate them.
+3. **Preps propose disconfirming tests.** When a standing (especially negative) read shapes advice,
+   the prep includes one question or observation for that meeting that could *falsify* the read, not
+   just confirm it.
+4. **Streak audits.** Around the third consecutive confirming entry, `/sync` says so and asks what
+   counter-evidence would look like; `/weekly-digest` surfaces **untested reads** — judgments that
+   have only ever been confirmed.
+
+**Where it lives.** `/sync` and `capture-post-1on1` (filing discipline); `/prep-1on1` and
+`/prep-boss-1on1` (hypothesis framing + a disconfirming test); `/weekly-digest` (untested-reads
+audit); the dossier templates' banner rule. Sources: Heuer, "Psychology of Intelligence Analysis"
+(ACH); Ross's fundamental attribution error; Kahneman on confirmation bias.
+
 ---
 
 ## Part 2 — Management principles encoded in the system
@@ -217,7 +256,7 @@ is also the feedstock for extracting your own playbooks (P7).
 
 ## How the principles interact
 
-The system-design principles keep the tool *alive* (P1, P2) and *trustworthy* (P3, P4); the
+The system-design principles keep the tool *alive* (P1, P2) and *trustworthy* (P3, P4, P8); the
 specialization and platform choices keep it *valuable and ownable* (P5, P6); and the whole thing only
 becomes a living assistant rather than a notes folder because of the compounding loop (P7). The
 management principles (M1–M9) are the *content* those mechanics carry — and they're drawn from

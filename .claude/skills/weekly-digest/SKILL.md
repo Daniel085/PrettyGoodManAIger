@@ -20,7 +20,9 @@ Produce:
 3. **Managing up** — what the boss should hear proactively (no surprises); open asks either direction.
 4. **Decisions** — due for revisit (nudge `/reflect-on-decisions`); anything made this week they should
    have logged.
-5. **Patterns & blind spots** — the step-back a busy week hides. 1–3, evidence-based.
+5. **Patterns & blind spots** — the step-back a busy week hides. 1–3, evidence-based. Include
+   **untested reads** (P8): any standing judgment about a person that has only ever collected
+   confirming evidence — name it, name its rival, and say what counter-evidence would look like.
 6. **The week ahead — top 3** — ruthless priority order, each with a concrete first action.
 
 End with the **single most important thing** to get right next week.

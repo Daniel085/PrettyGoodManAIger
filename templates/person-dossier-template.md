@@ -15,6 +15,9 @@ tags: [people, direct-report]
 > Citation convention (borrowed from huytieu/COG-second-brain, MIT): tag claims with
 > `[src: <where> | YYYY-MM-DD | confidence: high|med|low]`. Use confidence honestly —
 > early reads on a new report should mostly be `low`.
+> Trait labels ("difficult," "dismissive," "checked out") are HYPOTHESES, never facts: file the
+> behavior as the fact, the label as one reading with its strongest rival — and note what evidence
+> would separate them. (docs/PRINCIPLES.md, P8.)
 
 ## Compiled Truth
 _Current best understanding. Rewrite sections as evidence changes. For anything material,

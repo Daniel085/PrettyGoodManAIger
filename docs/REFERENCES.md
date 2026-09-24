@@ -62,6 +62,17 @@ Source of the decision file *structure*: context → decision → reasoning → 
 for management calls and add an explicit pre-registered prediction + revisit date.
 → `templates/decision-template.md`.
 
+**Richards J. Heuer Jr. — "Psychology of Intelligence Analysis"** (CIA Center for the Study of
+Intelligence, 1999; freely available).
+Source of **Analysis of Competing Hypotheses**: evidence is diagnostic only insofar as it
+discriminates *between* hypotheses — evidence consistent with your favored read is nearly worthless
+if it fits the rivals just as well, so hold the rivals explicitly and hunt disconfirmation. Paired
+with the **fundamental attribution error** (Lee Ross, 1977): we over-attribute others' behavior to
+character and under-attribute it to situation — which is why a trait read ("dismissive") always needs
+a situational rival ("decides before input arrives").
+→ Filing discipline in `/sync` and the capture prompts; disconfirming tests in both preps;
+untested-reads audit in `/weekly-digest`; dossier template banners. Principle **P8**.
+
 ### Further reading (not directly encoded, but adjacent)
 - **Clay Scroggins — "How to Lead When You're Not in Charge"** — leading through influence without
   positional authority.

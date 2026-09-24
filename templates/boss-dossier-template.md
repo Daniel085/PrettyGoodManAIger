@@ -13,6 +13,9 @@ tags: [people, managing-up]
 > communicate what they NEED TO HEAR, not what you want to say.
 > Citation: `[src: <where> | YYYY-MM-DD | confidence: high|med|low]`.
 > SECURITY: keep proprietary/customer/confidential data out unless company-blessed.
+> The whole read — archetype included — is a HYPOTHESIS, not a verdict: trait labels get a named
+> rival ("dismissive" vs. "decides before input arrives") and a note on what would separate them.
+> (docs/PRINCIPLES.md, P8.)
 
 ## Archetype
 _Primary wiring (often a blend). Pick the closest + note nuance._

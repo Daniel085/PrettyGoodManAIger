@@ -14,7 +14,7 @@ overview, then dive in here.
 - **[INSTALL.md](INSTALL.md)** — detailed install notes (Cowork and other surfaces).
 
 ## The why
-- **[PRINCIPLES.md](PRINCIPLES.md)** — the design rationale: system-design principles (P1–P7) and
+- **[PRINCIPLES.md](PRINCIPLES.md)** — the design rationale: system-design principles (P1–P8) and
   management principles (M1–M9), each mapped to where it lives in the kit.
 - **[REFERENCES.md](REFERENCES.md)** — full bibliography and lineage.
 

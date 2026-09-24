@@ -104,7 +104,7 @@ Your **real data lives in a separate working copy** (`~/pgmanaiger-working/`), n
 | [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md) | **A day in the life** — the rituals playing out, with sample output |
 | [docs/SKILLS.md](docs/SKILLS.md) | Per-skill reference: what each reads, produces, and when to run it |
 | [docs/FAQ.md](docs/FAQ.md) | Failure modes & troubleshooting — honest about where it bends |
-| [docs/PRINCIPLES.md](docs/PRINCIPLES.md) | The *why* — system-design (P1–P7) and management (M1–M9) principles |
+| [docs/PRINCIPLES.md](docs/PRINCIPLES.md) | The *why* — system-design (P1–P8) and management (M1–M9) principles |
 | [docs/REFERENCES.md](docs/REFERENCES.md) | Full bibliography and lineage |
 | [docs/PRIVACY.md](docs/PRIVACY.md) | What to keep out, data location, employer-policy, recovery |
 | [docs/INSTALL.md](docs/INSTALL.md) | Detailed install notes (Cowork + other surfaces) |
@@ -129,6 +129,9 @@ Each choice traces to a principle — full rationale and citations in
 - **Manage in two directions** — down (develop people) and up (mutual dependence, not flattery).
 - **Compounding is the product** — the feedback loop, not the file, is what makes it get smarter.
 - **Judge decisions by quality, not outcome** — log calls before the result is in; calibrate honestly.
+- **Rival the narrative** — trait reads of people are hypotheses with named rivals; preps carry
+  disconfirming tests; confirmation streaks get flagged. The dossier must not become an echo chamber
+  for what you already believe.
 
 ---
 

@@ -82,6 +82,20 @@ sensitive and consider rewriting history with `git filter-repo`. See [PRIVACY.md
 
 ## Using it well
 
+### Won't it just agree with my read of people?
+Left unguarded, yes — and that's the most seductive failure mode of a system that keeps your notes. It
+showed up in real use: a stakeholder was logged as "dismissive," and every capture kept fitting the
+label — until the evidence, pressed against rival explanations, showed he wasn't dismissive at all; he
+**makes decisions early, before all the information arrives**. Different frame, completely different
+move: get him your information *sooner*, instead of nursing a grievance.
+
+The kit now guards this structurally (principle **P8** in [PRINCIPLES.md](PRINCIPLES.md)): trait labels
+are filed as *hypotheses* with named rivals (the observed behavior is the fact; "dismissive" is one
+reading of it), preps include a question that could *disconfirm* a standing read, `/sync` flags
+confirmation streaks, and the weekly digest surfaces reads that have only ever been confirmed. You can
+help it: scribble behaviors, not just verdicts — though the filing discipline will split them for you
+either way.
+
 ### What counts as a decision worth logging?
 A **non-trivial call you could reasonably have gone the other way on**, where you'd learn something from
 being right or wrong — a prioritization, a people call, an escalation, a bet. *Not* routine or obvious

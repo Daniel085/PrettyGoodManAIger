@@ -14,6 +14,12 @@ what they want to say**, and leave with **decisions made**. (Full reference: `pr
 dossier's last update for fresh signal about the boss (a new pressure, something that landed badly, an
 overdue promise of theirs). Fold it in, flagged `[unswept]`.
 
+**Standing reads are hypotheses, not verdicts (P8).** The dossier's read of the boss (archetype
+included) is a working hypothesis. If advice leans on a characterological read — "dismissive,"
+"political," "doesn't value design" — present the strongest rival alongside it ("decides before input
+arrives"; "under CPO pressure this quarter") and suggest one thing to watch for in this meeting that
+could disconfirm the standing read. Wrong frames are costliest upward.
+
 Produce:
 1. **Read of them now** — archetype, current pressures, the one format rule that makes things land.
 2. **Open commitments & loops (both directions)** — surface anything they'd be blindsided by.

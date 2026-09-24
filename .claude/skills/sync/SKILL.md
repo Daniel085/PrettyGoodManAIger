@@ -22,6 +22,11 @@ Do this in order:
    note contains real signal about a report or the boss, draft the Compiled-Truth change + an
    append-only Timeline entry, tagged `[src: meeting | <date> | confidence: ...]`. Separate observed
    from inferred. Wait for approval before writing.
+   **File behavior before attribution (P8).** If a raw note carries a trait verdict ("dismissive,"
+   "difficult," "checked out"), the *behavior* is the fact; the label is a hypothesis — file it with a
+   named rival reading ("dismissive of the work" vs. "decides before input arrives"). And watch for
+   streaks: around the third consecutive entry confirming the same read, say so and ask what
+   counter-evidence would look like — don't just thicken the narrative.
 5. **Brief end-of-sync summary:** what changed, what's still hot, anything to do before end of day.
 
 **Rules:** Approve-don't-overwrite is non-negotiable for dossiers. Be conservative with confidence.

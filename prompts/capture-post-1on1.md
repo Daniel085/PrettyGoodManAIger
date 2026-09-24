@@ -31,6 +31,10 @@ current dossier and my raw notes from a 1:1. Produce updates — do not rewrite 
 **Rules:**
 - Never overwrite history. Material changes to Compiled Truth keep the old claim in the Timeline.
 - Separate **observed** from **inferred** — never harden a guess into a fact.
+- **File behavior before attribution.** Trait verdicts in my notes ("dismissive," "difficult") are
+  hypotheses: the behavior is the fact; file the label with a named rival reading. If this is the
+  ~3rd straight entry confirming the same read of someone, say so and ask what counter-evidence
+  would look like.
 - If the notes are thin, say so and propose less. Don't invent.
 - Output as an explicit list of edits (file + section + old→new) I can approve, then the final files.
 

@@ -46,7 +46,9 @@ offers to run prep for any 1:1s today. *Synthesizes, doesn't summarize; honest w
 Processes the scratchpad (every item → task board, memory, or deleted) and any new meeting notes
 (action items, decisions, coaching signal). Updates the task board. **Proposes dossier updates as diffs
 you approve** — for reports *and* the boss — never silently rewriting (principle P4). This is the ritual
-that keeps every dossier current.
+that keeps every dossier current. It also files **behavior before attribution** (P8): trait verdicts in
+your raw notes become hypotheses with named rivals, and around the third straight entry confirming the
+same read it flags the streak instead of thickening the narrative.
 
 ### `/wrap-up` — end-of-day ritual
 Reflects on the day into the daily note, updates long-term memory (selectively — it's not a diary) and
@@ -60,7 +62,9 @@ Reflects on the day into the daily note, updates long-term memory (selectively �
 Reads a report's dossier and produces a 60-second brief: one-line read, open commitments both
 directions (flags what you owe that's slipping), the current growth edge (or "discover it" if unknown),
 recurring tension to watch, 2–3 coaching questions *specific to this person*, and what to bring/decide.
-Ends with the single most important thing to get right. *Refuses to pad a thin dossier.*
+Ends with the single most important thing to get right. *Refuses to pad a thin dossier.* Standing
+characterological reads come framed as hypotheses with their strongest rival, plus one question that
+could disconfirm rather than confirm (P8).
 
 ---
 
@@ -71,7 +75,9 @@ Reads the boss dossier and turns your agenda into a **decision room**: decisions
 blockers only they can clear, judgment calls you want their read on — pure status gets converted or
 cut. Identifies genuine *advice-not-feedback* opportunities (and refuses to manufacture one). Packages
 each item in the boss's archetype, format, and **currencies they value**, leading with the answer
-(Pyramid). Pressure-tests for the questions you're not answering. Ends with a strength × warmth self-read.
+(Pyramid). Pressure-tests for the questions you're not answering. Ends with a strength × warmth
+self-read. The dossier's read of the boss is treated as a hypothesis — rivals named, with something to
+watch for that could disconfirm it (P8).
 
 ### `/build-boss-profile` (occasional)
 The deep build. Reads recent **email and Slack** with a boss/stakeholder to infer archetype, mutual
@@ -106,8 +112,9 @@ Declines honestly when history is too thin rather than inventing generic advice.
 ### `/weekly-digest` (weekly)
 Reads across memory, dossiers, decisions, daily notes, accomplishments, and the task board to produce a
 **Leadership Weather Report**: the overall read, who needs attention, managing-up moves, decisions due
-for revisit, blind-spot patterns, and a ruthless top-3 for the week ahead. *Synthesizes and prioritizes —
-if everything's listed, nothing is surfaced.*
+for revisit, blind-spot patterns — including **untested reads**, judgments about people that have only
+ever been confirmed (P8) — and a ruthless top-3 for the week ahead. *Synthesizes and prioritizes — if
+everything's listed, nothing is surfaced.*
 
 ---
 

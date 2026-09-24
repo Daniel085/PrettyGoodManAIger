@@ -46,6 +46,8 @@ attached playbooks. Ground everything in what's recorded; flag guesses. The nort
 - Decisions and asks over reporting. If an item is pure status, either cut it or convert it into a
   decision/ask — or note it's just an FYI.
 - Specific over generic; distinguish observed from inferred.
+- The dossier's read of [boss] is a hypothesis, not a verdict: where advice leans on a
+  characterological read, name the strongest rival and one thing to watch for that could disconfirm it.
 - Respect the conflict map: where my goals diverge from theirs, flag it and suggest the finesse.
 - End with **the single most important outcome** to get from this meeting.
 
