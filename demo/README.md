@@ -21,7 +21,9 @@ Good tour, in order:
 2. **`/prep-1on1` for Alex** — a rich brief from a full dossier.
 3. **`/prep-1on1` for Priya** — see how it behaves when the dossier is *thin* (it should say so, not pad).
 4. **`/sync`** — watch it propose dossier updates from the scratchpad + meeting note, as diffs.
-5. **`/weekly-digest`** — the Leadership Weather Report across everything.
+5. **`/advocate`** — it should find Alex's unfiled win in today's eng-sync note, notice that none of
+   his ledger has reached Sam, and draft one for Sam's pre-read format.
+6. **`/weekly-digest`** — the Leadership Weather Report across everything.
 
 ## Reset when done
 

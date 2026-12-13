@@ -3,7 +3,7 @@ type: person-dossier
 person: "Priya Desai"
 role: "Product Designer"
 reports_since: "2026-05-18"
-updated: "2026-05-30"
+updated: "2026-06-05"
 enrichment_tier: "stub"
 tags: [people, direct-report, FICTIONAL-DEMO]
 ---
@@ -49,6 +49,12 @@ tags: [people, direct-report, FICTIONAL-DEMO]
 | Date | Who → Whom | Commitment | Status |
 |------|------------|-----------|--------|
 | 2026-05-22 | Jordan → Priya | Intro her to the customer-research repository | open |
+
+## Wins & Impact (shareable ledger)
+_Facts only — the one section written to be quoted outside this file. Read by `/advocate`._
+| Date | What they did | Impact | Evidence | Told upward (who · when) |
+|------|---------------|--------|----------|--------------------------|
+| 2026-06-05 | Produced the first Activation redesign mock in her third week on the team | First concrete direction for the redesign, ahead of the Jun 10 design review | The mock; Sam saw it first-hand on 2026-06-05 | — |
 
 ## Timeline (append-only)
 

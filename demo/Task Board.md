@@ -1,12 +1,14 @@
 # Task Board (FICTIONAL DEMO DATA)
 
+_Last sync: 2026-06-05 13:10_
+
 ## Up Next
 - [ ] Schedule the Alex↔Marco retro (owed since Apr 22 — keeps slipping)
 - [ ] Send Sam the inbox-decision pre-read before Thursday's CPO sync
 - [ ] Confirm demo environment for Aug 20 advisory demo (eng asked Jun 8)
 
 ## In Progress
-- [ ] Draft CPO pre-read one-pager (due to Sam by Thu Jun 11)
+- [ ] Draft CPO pre-read one-pager (due to Sam Wed night, Jun 10 — CPO sync is Thu)
 - [ ] Review Priya's activation redesign mocks (design review Wed Jun 10)
 
 ## Completed (This Week)

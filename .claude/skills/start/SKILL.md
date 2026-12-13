@@ -20,7 +20,7 @@ Do this in order:
 4. **Create today's daily note** from `templates/daily-note-template.md` if it doesn't exist yet
    (`Daily Notes/YYYY-MM-DD.md`).
 5. **Glance at unprocessed sources** — if `Scratchpad.md` has items or `Meetings/` has notes newer than
-   the last sync, fold anything urgent into the briefing (flagged as unswept) and add a one-line
+   the last sync (the `Last sync:` line at the top of `Task Board.md`), fold anything urgent into the briefing (flagged as unswept) and add a one-line
    heads-up: "N unprocessed items — worth a /sync." Don't process them here; that's /sync's job.
 6. **Present "this morning's briefing" — a 5-line SYNTHESIS, not a summary** (apply the synthesis
    playbook: proper nouns and numbers, not vibes):

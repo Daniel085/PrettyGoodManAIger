@@ -45,6 +45,7 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 ├── .claude/skills/                  ← the slash-command runtime (Claude Code / Cowork)
 │   ├── onboard, start, sync, wrap-up        (daily rituals — the heartbeat)
 │   ├── prep-1on1, prep-boss-1on1            (managing down / up)
+│   ├── advocate                             (your reports' wins, carried upward)
 │   ├── capture-decision, reflect-on-decisions
 │   ├── build-boss-profile, extract-playbooks   (occasional deep builds)
 │   ├── ai-leverage-audit                       (periodic: where AI raises your leverage)

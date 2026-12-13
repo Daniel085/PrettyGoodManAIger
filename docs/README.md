@@ -9,7 +9,7 @@ overview, then dive in here.
 - **[../SETUP.md](../SETUP.md)** — architecture + install + the public-package-vs-working-copy model.
 
 ## Reference
-- **[SKILLS.md](SKILLS.md)** — all 11 skills: what each reads, produces, and when to run it.
+- **[SKILLS.md](SKILLS.md)** — all 13 skills: what each reads, produces, and when to run it.
 - **[FAQ.md](FAQ.md)** — failure modes & troubleshooting, honest about where the system bends.
 - **[INSTALL.md](INSTALL.md)** — detailed install notes (Cowork and other surfaces).
 

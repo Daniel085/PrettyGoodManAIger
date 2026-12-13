@@ -18,6 +18,10 @@ Do this in order:
    Propose changes; let the user confirm material edits.
 3. **Update `Accomplishments.md`** with new feedback received, wins, or shipped items. This is the file
    that pays off at perf/promo time — capture it while it's fresh.
+   **Whose win was it?** If something from today was a report's work rather than the user's, propose
+   a row for that person's `## Wins & Impact` ledger in `people/<name>.md` (approve before writing —
+   P4; same row rules as `/sync`: facts only, "impact not yet known" if unknown, "Told upward" "—") — and keep it out of the user's own Shipped table, or note it there as "led by <name>". Ask
+   once: "did anyone on your team do something today that your boss should hear about?"
 4. **Offer to log a decision.** If a meaningful judgment call was made today, offer to run
    `/capture-decision` (don't force it for routine calls).
 5. **Final cleanup** of the scratchpad and task board.

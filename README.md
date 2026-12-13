@@ -63,11 +63,12 @@ The core design bet:
 /wrap-up  evening  →  reflects, updates memory + accomplishments, offers to log a decision
 ```
 
-**The substance — the rituals feed four compounding loops:**
+**The substance — the rituals feed five compounding loops:**
 
 | Loop | Capture → Payoff |
 |------|------------------|
 | **Managing down** (reports) | `capture` in `/sync` → `/prep-1on1` reads it back |
+| **Advocating** (reports → boss) | `/sync` + `/wrap-up` file wins in each dossier's ledger → `/advocate` + `/prep-boss-1on1` carry them for your boss |
 | **Managing up** (boss) | `/build-boss-profile` → `/prep-boss-1on1`, refreshed via `/sync` |
 | **Reflecting** (judgment) | `/capture-decision` (before outcome) → `/reflect-on-decisions` (grade later) |
 | **Synthesizing** (weekly) | everything → `/weekly-digest` Leadership Weather Report |
@@ -81,7 +82,7 @@ feedback loop is what "gets smarter as you lead" actually means. Full detail in
 ## What's in the box
 
 ```
-.claude/skills/   12 slash-command skills (auto-discovered) — see docs/SKILLS.md
+.claude/skills/   13 slash-command skills (auto-discovered) — see docs/SKILLS.md
 templates/        schemas: memory, task-board, scratchpad, accomplishments, daily/meeting notes,
                   + person/boss/decision/playbook dossiers — copied into your working copy
 playbooks/        reusable management plays (seeded frameworks + your own, over time)

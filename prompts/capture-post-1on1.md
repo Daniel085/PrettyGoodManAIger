@@ -25,7 +25,10 @@ current dossier and my raw notes from a 1:1. Produce updates — do not rewrite 
    File these under Growth Edge / Strengths / Stakeholder context as appropriate, flagged as
    hypothesis (`[src: inference]`) vs. observation (`[src: 1:1]`).
 5. **Timeline entry** — one dated, factual append-only bullet summarizing the conversation.
-6. **Decisions made** — if I made a meaningful judgment call in this 1:1, flag it and offer to log it
+6. **Wins for the ledger** — anything they did that's worth crediting upward → a new row for
+   `## Wins & Impact` (date · what they did · impact · evidence; "Told upward" set to "—"). Facts only, no
+   coaching read; unknown impact is "impact not yet known". Ask me: "anything here worth amplifying?"
+7. **Decisions made** — if I made a meaningful judgment call in this 1:1, flag it and offer to log it
    via `capture-decision.md` (don't force it for routine calls).
 
 **Rules:**

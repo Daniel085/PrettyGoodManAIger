@@ -29,16 +29,23 @@ attached playbooks. Ground everything in what's recorded; flag guesses. The nort
    - **Blockers only they can clear** — escalations needing their leverage/air cover.
    - **Judgment calls** — "here's my read + recommendation; where do you push back?"
 
-4. **Advice-not-feedback opportunities** — identify any GENUINELY high-stakes, ambiguous call where I
+4. **Team wins to surface** — from the `## Wins & Impact` ledger in each report dossier I've attached,
+   pick at most one or two rows not yet told upward ("Told upward" is "—" or empty) that touch what [boss] is measured on. One line
+   each: the report named as owner, what they did, the number if there is one. Ledger rows only —
+   never the private coaching sections — except a fresh win in the notes I've pasted below that isn't
+   filed yet: surface it marked "not yet on the ledger", with the row to add. Flag anyone with nothing
+   told upward in the last 6 weeks (never told counts). If nothing is worth telling, say so. (`advocate.md` does the full pass.)
+
+5. **Advice-not-feedback opportunities** — identify any GENUINELY high-stakes, ambiguous call where I
    should pull them in as a co-owner. Draft the ask in the "here's my recommendation + why → what am I
    missing? what risks?" form. Apply the guardrail: if nothing is high-stakes enough, say so — don't
    manufacture one (overuse inverts the effect).
 
-5. **How to package each item for THIS boss** — translate into their archetype, preferred format, and
+6. **How to package each item for THIS boss** — translate into their archetype, preferred format, and
    the **currencies they value** (what's in it for them). Lead with the answer (Pyramid Principle); if
    an item is tangled, structure my thinking with SCQA first.
 
-6. **Pressure-test** — "What questions should I expect that I'm not answering? Where might [boss]'s
+7. **Pressure-test** — "What questions should I expect that I'm not answering? Where might [boss]'s
    typical fears/anxieties (from the dossier) creep back in?" Give me the 2–3 likeliest and a crisp
    response to each.
 
@@ -55,6 +62,7 @@ attached playbooks. Ground everything in what's recorded; flag guesses. The nort
 
 ## Context
 - Boss/stakeholder: `boss/<name>.md`
+- Report dossiers, for their wins ledgers (optional): `people/*.md`
 - Playbooks to apply: `playbooks/one-on-one-as-decision-room.md`, `playbooks/advice-not-feedback.md`,
   `playbooks/scqa-and-pyramid.md`, `playbooks/synthesis-30-second-update.md`
 - What's live this week (decisions pending, fires, asks): `<paste a few lines>`

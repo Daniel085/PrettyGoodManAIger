@@ -1,6 +1,6 @@
 # Skills Reference
 
-The 12 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
+The 13 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
 `.claude/skills/` and invoked as slash commands (`/start`, `/prep-1on1`, …). Each also has a
 plain-prompt twin in `prompts/` for use in any LLM without the skills runtime (principle P6).
 
@@ -17,6 +17,7 @@ audit.
 | `/sync` | every mid-day | scratchpad, new meeting notes | sorted tasks/memory; proposed dossier updates (you approve) |
 | `/wrap-up` | every evening | the day's notes | updated memory + accomplishments; optional decision log |
 | `/prep-1on1` | before a report 1:1 | that report's dossier | a 60-second coaching brief |
+| `/advocate` | before a boss 1:1; at review time | every report's Wins & Impact ledger + the boss dossier | wins drafted for your boss, a coverage check, or a review/promo packet |
 | `/prep-boss-1on1` | before a boss 1:1 | the boss dossier + playbooks | a decision-room agenda packaged for that boss |
 | `/capture-decision` | after a hard call | your 4 answers | a frozen decision file (prediction + revisit date) |
 | `/reflect-on-decisions` | quarterly | `decisions/` | graded verdicts + calibration patterns; playbook candidates |
@@ -45,16 +46,18 @@ biggest unresolved decision, who needs attention, 1:1 prep, anything overdue), a
 offers to run prep for any 1:1s today. *Synthesizes, doesn't summarize; honest when data is thin.*
 
 ### `/sync` — mid-day ritual
-Processes the scratchpad (every item → task board, memory, or deleted) and any new meeting notes
+Processes the scratchpad (every item → task board, memory, a dossier, or deleted) and any new meeting notes
 (action items, decisions, coaching signal). Updates the task board. **Proposes dossier updates as diffs
 you approve** — for reports *and* the boss — never silently rewriting (principle P4). This is the ritual
 that keeps every dossier current. It also files **behavior before attribution** (P8): trait verdicts in
 your raw notes become hypotheses with named rivals, and around the third straight entry confirming the
-same read it flags the streak instead of thickening the narrative.
+same read it flags the streak instead of thickening the narrative. And it **files wins**: a report
+doing something worth crediting becomes a proposed row in their Wins & Impact ledger, for `/advocate`.
 
 ### `/wrap-up` — end-of-day ritual
 Reflects on the day into the daily note, updates long-term memory (selectively — it's not a diary) and
-`Accomplishments.md` (feedback/wins, while fresh), and offers to log a decision. Tone: encouraging.
+`Accomplishments.md` (feedback/wins, while fresh) — routing a report's win to *their* ledger, not
+yours — and offers to log a decision. Tone: encouraging.
 
 ---
 
@@ -68,6 +71,16 @@ Ends with the single most important thing to get right. *Refuses to pad a thin d
 characterological reads come framed as hypotheses with their strongest rival, plus one question that
 could disconfirm rather than confirm (P8).
 
+### `/advocate`
+Carries your reports' work upward. Reads the **Wins & Impact ledger** in each report's dossier — the
+one section written to be quoted outside the file — and the boss dossier, then: proposes ledger rows
+for wins sitting unfiled in your notes (as diffs you approve, P4); drafts **at most two wins to tell
+your boss now**, report named as owner, in the boss's format and currencies; and runs a **coverage
+check** — who you haven't advocated for in six weeks, and whether one person is collecting most of
+the credit because their work is simply more visible to you (P8). Name a person and say "packet" for
+an evidence-backed review or promo case built from their ledger alone. *Never quotes the private
+coaching sections; refuses to manufacture a win; drafts the words but you send them.*
+
 ---
 
 ## Managing up — your boss & stakeholders
@@ -75,7 +88,8 @@ could disconfirm rather than confirm (P8).
 ### `/prep-boss-1on1`
 Reads the boss dossier and turns your agenda into a **decision room**: decisions you need made,
 blockers only they can clear, judgment calls you want their read on — pure status gets converted or
-cut. Identifies genuine *advice-not-feedback* opportunities (and refuses to manufacture one). Packages
+cut. Adds a **team wins to surface** slot: one or two untold rows from your reports' ledgers, each
+named to its owner. Identifies genuine *advice-not-feedback* opportunities (and refuses to manufacture one). Packages
 each item in the boss's archetype, format, and **currencies they value**, leading with the answer
 (Pyramid). Pressure-tests for the questions you're not answering. Ends with a strength × warmth
 self-read. The dossier's read of the boss is treated as a hypothesis — rivals named, with something to

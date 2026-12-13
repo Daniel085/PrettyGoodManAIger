@@ -11,6 +11,8 @@ Open one alongside the relevant dossier and run.
 | `capture-post-1on1.md` | raw 1:1 notes + report dossier | proposed dossier edits to approve |
 | `prep-1on1.md` | report dossier (+ playbooks) | 60-second pre-meeting brief |
 
+| `advocate.md` | report dossiers' Wins & Impact ledgers + boss dossier | wins drafted for your boss + coverage check; or a review/promo packet |
+
 **The loop:** prep → have the 1:1 → capture → (dossier gets richer) → better prep next time.
 That compounding is the whole point: the brain gets smarter as you lead.
 

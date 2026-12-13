@@ -62,6 +62,17 @@ _Promises made, either direction. Surfaced before the next 1:1 — never drop a 
 |------|------------|-----------|--------|
 |      |            |           |        |
 
+## Wins & Impact (shareable ledger)
+_The one section written to be quoted OUTSIDE this file — to your boss, in a review, in a promo case.
+Facts only: what they did, what it changed, where the proof is. No coaching judgments, no growth-edge
+commentary, nothing you wouldn't say with them in the room. Oldest → newest; append, don't rewrite.
+"Told upward" starts as "—" and is filled (who · date) only once you have told that person about the
+win and credited your report by name; them happening to see the work doesn't count. A "—" is an
+advocacy debt. Read by `/advocate`._
+| Date | What they did | Impact | Evidence | Told upward (who · when) |
+|------|---------------|--------|----------|--------------------------|
+|      |               |        |          | —                        |
+
 ## Timeline (append-only)
 _Dated factual entries. Newest first. Never rewritten — this is the audit trail behind Compiled Truth._
 

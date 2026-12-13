@@ -68,6 +68,13 @@ tags: [people, direct-report, FICTIONAL-EXAMPLE]
 | 2026-03-18 | Me → Alex | Find an exec-visibility opportunity this quarter | done |
 | 2026-03-18 | Alex → Me | Draft a one-page Staff-readiness self-assessment | open |
 
+## Wins & Impact (shareable ledger)
+_Facts only — the one section written to be quoted outside this file. Read by `/advocate`._
+| Date | What they did | Impact | Evidence | Told upward (who · when) |
+|------|---------------|--------|----------|--------------------------|
+| 2026-02-24 | Ran 9 customer interviews and reframed "onboarding is too long" as "admins can't invite their team until step 6" | Invite step moved to step 2; the redesign brief was rewritten around it | Research readout doc; redesign brief v2 | VP Product · 2026-03-05 (weekly update) |
+| 2026-05-12 | Onboarded the new designer onto Activation: wrote the context doc, paired on the first two research sessions | Designer shipped a first mock in week 3 | Context doc; design team's thanks in channel | — |
+
 ## Timeline (append-only)
 
 ### 2026-04-15
