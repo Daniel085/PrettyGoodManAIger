@@ -23,7 +23,9 @@ Good tour, in order:
 4. **`/sync`** — watch it propose dossier updates from the scratchpad + meeting note, as diffs.
 5. **`/advocate`** — it should find Alex's unfiled win in today's eng-sync note, notice that none of
    his ledger has reached Sam, and draft one for Sam's pre-read format.
-6. **`/weekly-digest`** — the Leadership Weather Report across everything.
+6. **`/boss-checkin`** — `/start` should already have told you it's due Jun 18. Prep reads the March
+   check-in, checks what Jordan actually changed since, and asks for predictions before the meeting.
+7. **`/weekly-digest`** — the Leadership Weather Report across everything.
 
 ## Reset when done
 

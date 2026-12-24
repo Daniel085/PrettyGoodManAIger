@@ -22,7 +22,10 @@ That compounding is the whole point: the brain gets smarter as you lead.
 | `build-boss-profile.md` | Gmail/Slack connectors (default) or pasted comms | draft boss dossier |
 | `prep-boss-1on1.md` | boss dossier + managing-up playbooks | decision-room 1:1 brief |
 
-`build-boss-profile.md` defaults to pulling from your email/Slack connectors and falls back to paste.
+| `boss-checkin.md` | accomplishments + boss dossier + last check-in | before: self-assessment, questions, frozen predictions · after: the gap, filed feedback, next due date |
+
+`boss-checkin.md` is the other direction of managing up: every ~3 months, ask your boss how *you* are
+doing. `build-boss-profile.md` defaults to pulling from your email/Slack connectors and falls back to paste.
 Grounded in Gabarro & Kotter (mutual dependence), Cohen & Bradford (currencies), Neffinger & Kohut
 (strength × warmth) — see `templates/boss-dossier-template.md` and the docs.
 

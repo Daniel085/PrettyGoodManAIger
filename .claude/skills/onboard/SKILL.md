@@ -69,6 +69,11 @@ https://claude.ai/code/routines). Note the real constraint: Routines run on Anth
 - /start at their morning start time (ask).
 - /sync mid-day (ask; default 1pm).
 - /wrap-up end of day (ask; default 5pm).
+Then the slower clock: in `assistant-config.md`, fill the **Periodic Exercises** table — set the
+manager check-in's *Next due* to the actual date 4 weeks from today (early enough to set a baseline, late enough to
+have something to assess). Tell them in one line: "About every three months I'll prompt you to ask
+<manager> how you're doing — `/start` will say when it's due." Nothing to schedule separately; the
+daily ritual carries it.
 If they decline automation, document the manual pattern: just type `/start`, `/sync`, `/wrap-up` at
 those times. (Honest note: unscheduled rituals are the #1 reason systems like this die — encourage the
 schedule, but respect their call.)

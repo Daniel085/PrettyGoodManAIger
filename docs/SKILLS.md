@@ -1,6 +1,6 @@
 # Skills Reference
 
-The 13 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
+The 14 skills that make up Pretty Good Man-AI-ger. On Claude Code / Cowork they're auto-discovered from
 `.claude/skills/` and invoked as slash commands (`/start`, `/prep-1on1`, …). Each also has a
 plain-prompt twin in `prompts/` for use in any LLM without the skills runtime (principle P6).
 
@@ -19,6 +19,7 @@ audit.
 | `/prep-1on1` | before a report 1:1 | that report's dossier | a 60-second coaching brief |
 | `/advocate` | before a boss 1:1; at review time | every report's Wins & Impact ledger + the boss dossier | wins drafted for your boss, a coverage check, or a review/promo packet |
 | `/prep-boss-1on1` | before a boss 1:1 | the boss dossier + playbooks | a decision-room agenda packaged for that boss |
+| `/boss-checkin` | every ~3 months (the rituals tell you when) | accomplishments, graded decisions, boss dossier, last check-in | a self-assessment + frozen predictions before; the gap, filed feedback and next due date after |
 | `/capture-decision` | after a hard call | your 4 answers | a frozen decision file (prediction + revisit date) |
 | `/reflect-on-decisions` | quarterly | `decisions/` | graded verdicts + calibration patterns; playbook candidates |
 | `/weekly-digest` | weekly | everything | a Leadership Weather Report + ruthless top-3 |
@@ -42,7 +43,8 @@ build. **Never writes real data into the public repo** — it sets up a separate
 ### `/start` — morning ritual
 Reads memory first (always), then the task board and — if connected — today's calendar, new Jira/Linear
 items, overnight email. Creates today's daily note. Hands you a **5-line synthesis** (top 3 priorities,
-biggest unresolved decision, who needs attention, 1:1 prep, anything overdue), asks your intentions, and
+biggest unresolved decision, who needs attention, 1:1 prep, anything overdue), flags any **periodic
+exercise** coming due (the *Periodic Exercises* table in `assistant-config.md`), asks your intentions, and
 offers to run prep for any 1:1s today. *Synthesizes, doesn't summarize; honest when data is thin.*
 
 ### `/sync` — mid-day ritual
@@ -94,6 +96,21 @@ each item in the boss's archetype, format, and **currencies they value**, leadin
 (Pyramid). Pressure-tests for the questions you're not answering. Ends with a strength × warmth
 self-read. The dossier's read of the boss is treated as a hypothesis — rivals named, with something to
 watch for that could disconfirm it (P8).
+
+### `/boss-checkin` (every ~3 months)
+The conversation managers skip: asking your own boss how *you* are doing. **Prep** drafts a
+self-assessment from your evidence, gives you five narrow questions at most ("what should I do more
+of?" beats "how am I doing?"), and has you **freeze your predictions** of the answers before the
+meeting. **Debrief** records what was said, scores the gap against those predictions — where your
+picture of how you're seen is off — picks one or two changes, files the feedback to
+`Accomplishments.md`, and drafts the follow-up to your boss. One conversation is treated as one data
+point, not a verdict (P8).
+
+**How it stays periodic:** nothing extra to schedule. `assistant-config.md` has a *Periodic Exercises*
+table with a "Next due" date; `/start` mentions it daily from two weeks out, `/weekly-digest` escalates
+it when overdue, `/prep-boss-1on1` reminds you to ask for the slot, and the debrief sets the next date
+13 weeks on. `/onboard` seeds the first one four weeks after setup; an older install gets the row
+added by `/start`.
 
 ### `/build-boss-profile` (occasional)
 The deep build. Reads recent **email and Slack** with a boss/stakeholder to infer archetype, mutual

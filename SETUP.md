@@ -45,6 +45,7 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 ├── .claude/skills/                  ← the slash-command runtime (Claude Code / Cowork)
 │   ├── onboard, start, sync, wrap-up        (daily rituals — the heartbeat)
 │   ├── prep-1on1, prep-boss-1on1            (managing down / up)
+│   ├── boss-checkin                         (every ~3 months: ask your boss how YOU are doing)
 │   ├── advocate                             (your reports' wins, carried upward)
 │   ├── capture-decision, reflect-on-decisions
 │   ├── build-boss-profile, extract-playbooks   (occasional deep builds)
@@ -60,7 +61,7 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 ~/pgmanaiger-working/                ← your private install (separate, never committed)
 ├── assistant-config.md  Memory/memory.md
 ├── Task Board.md  Scratchpad.md  Accomplishments.md
-├── Daily Notes/  Meetings/
+├── Daily Notes/  Meetings/  Checkins/
 └── people/  boss/  decisions/        ← your real, private dossiers and decisions
 ```
 
@@ -72,6 +73,9 @@ PrettyGoodManAIger/                  ← public package (this repo) — no real 
 - **`/wrap-up`** (evening) → updates memory + accomplishments; offers to log a decision.
 - **On demand:** `/prep-1on1`, `/prep-boss-1on1` before meetings; `/capture-decision` after a hard call.
 - **Weekly:** `/weekly-digest` — the Leadership Weather Report across everything.
+- **Every ~3 months:** `/boss-checkin` — ask your own manager how you're doing. You don't have to
+  remember: `/start` and `/weekly-digest` read the *Periodic Exercises* table in `assistant-config.md`
+  and tell you when it's due; the skill resets the date when you debrief.
 - **Quarterly:** `/reflect-on-decisions` — grade your judgment; `/extract-playbooks` to codify your moves.
 - **Monthly or quarterly:** `/ai-leverage-audit` — where AI could raise your leverage: your own working
   week, your product's customer experience, and the capability frontier vs. your problem space. Writes

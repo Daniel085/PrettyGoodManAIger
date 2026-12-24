@@ -47,4 +47,8 @@ Produce:
 End with the **strength × warmth self-read** for this specific meeting and the single most important
 outcome to get.
 
+If a manager check-in is due within 3 weeks or overdue (Periodic Exercises in `assistant-config.md`)
+and no `Checkins/` file shows it `booked: true`, add one line: ask for the 30 minutes in this
+meeting (if `/boss-checkin` prep has run, the drafted ask and pre-read are in hand; if not, run it first). Don't run the check-in inside the decision room.
+
 **Rules:** Decisions over reporting. Respect the conflict map. Distinguish observed from inferred.

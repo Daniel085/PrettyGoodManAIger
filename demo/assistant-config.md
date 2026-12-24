@@ -14,6 +14,11 @@
 - /start: 8:30am · /sync: 1:00pm · /wrap-up: 5:15pm
 - Automated via Routines? no (manual in demo)
 
+## Periodic Exercises
+| Exercise | Skill | Cadence | Last done | Next due |
+|----------|-------|---------|-----------|----------|
+| Check-in with my manager: how am I doing? | /boss-checkin | 13 weeks | 2026-03-19 | 2026-06-18 |
+
 ## Name Canonicalization Map
 | You say | Means |
 |---------|-------|

@@ -35,6 +35,8 @@ For each report where something's up — surface it, don't list everyone:
 ### 3. Managing up
 - Anything my boss/skip should hear from me proactively this week (no surprises).
 - Open asks/decisions I'm waiting on from them, and any I should be driving.
+- **Is my own check-in due?** If it's been ~3 months since I last asked my boss how I'm doing (see
+  `Checkins/`, or ask me), say so and point me to `boss-checkin.md`.
 
 ### 4. Decisions
 - **Due for revisit** — decisions whose `revisit` date has passed; nudge me to grade them via
