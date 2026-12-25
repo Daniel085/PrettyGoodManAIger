@@ -2,6 +2,7 @@
 type: boss-checkin
 boss: "{{boss-name}}"
 date: "YYYY-MM-DD"                 # the meeting date (until booked: the due date, as a placeholder)
+prepared_on: ""                    # the day predictions were frozen (status became prepared)
 booked: false                      # true once the meeting is actually in the calendar
 status: "draft | prepared | done"  # draft = predictions not in yet · prepared = predictions frozen,
                                    # not yet debriefed · done = debriefed

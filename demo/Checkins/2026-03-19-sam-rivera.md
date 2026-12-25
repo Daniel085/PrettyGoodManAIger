@@ -2,6 +2,7 @@
 type: boss-checkin
 boss: "Sam Rivera"
 date: "2026-03-19"
+prepared_on: "2026-03-10"
 booked: true
 status: "done"
 previous: ""

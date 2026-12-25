@@ -23,7 +23,7 @@ Produce:
    overdue is named here with its date — an overdue manager check-in goes in the top 3 once it's more
    than two weeks late. A `Checkins/` file at `status: prepared` and `booked: true`, past its date, means the
    conversation happened (or didn't) and was never debriefed: say so. One that is prepared but still `booked: false` a week
-   after it was made means the ask hasn't been made: say that instead. If the table or row is
+   after its `prepared_on` date has no slot yet: say that instead, and ask whether the ask went out. If the table or row is
    missing or its date unreadable, repair it by the rule in `/start` step 5 rather than staying silent.
 4. **Decisions** — due for revisit (nudge `/reflect-on-decisions`); anything made this week they should
    have logged.

@@ -26,7 +26,8 @@ Do this in order:
    row whose *Next due* is within 14 days or past, add one line to the briefing: what it is, when
    it's due (or how overdue), and the skill to run — below the five briefing lines, not one of them.
    Say it every day until it's done, but one line, not a lecture. For the manager check-in, look in
-   `Checkins/` first, and let the newest file's state set the line: `draft` → "prep started —
+   `Checkins/` first. If the newest file (by its `date:` field) is not `done`, its state replaces the
+   due/overdue wording — don't call something overdue that is prepared or booked: `draft` → "prep started —
    predictions still needed: `/boss-checkin`"; `prepared` and `booked: false` → "prepared, not booked
    — ask <boss> for the slot"; `prepared` and `booked: true` → "booked for <its date>", or, once that
    date has passed, "debrief it: `/boss-checkin`".

@@ -20,6 +20,8 @@ the part that makes it honest — writes down what they expect to hear *before* 
   now booked: set `booked: true`, put the real date in `date:`, the filename and the heading, and tick
   the "Book the check-in" task. Don't debrief a conversation that hasn't happened.
 - Anything else → **Prep**.
+- The user says to skip this quarter → see *Skipping a quarter* below, whatever the file state; a
+  `draft` or `prepared` file stays as it is and is picked up next time.
 
 ## Mode 1 — Prep (a week or two before the due date)
 
@@ -55,10 +57,12 @@ the part that makes it honest — writes down what they expect to hear *before* 
    down their words, not your summary; thank them.
 
 **Save** `Checkins/YYYY-MM-DD-<boss-name-lowercase-hyphenated>.md` from
-`templates/checkin-template.md`. Status is `prepared` only once every prediction is in; if the user
-stops before that, save it as `draft`. If the meeting is booked, the date (filename, `date:`,
+`templates/checkin-template.md`. Status is `prepared` only once every prediction is in — set
+`prepared_on` to that day; if the user stops before that, save it as `draft` (predictions already
+given are frozen all the same). If the meeting is booked, the date (filename, `date:`,
 heading) is the meeting date and `booked: true`. If not, use the row's *Next due* as a placeholder
-with `booked: false`, and add "Book the check-in with <boss>" to the Task Board (Up Next).
+with `booked: false`, and add "Book the check-in with <boss>" to the Task Board (Up Next) if it
+isn't already there.
 
 ## Mode 2 — Debrief (same day as the meeting)
 
@@ -67,7 +71,8 @@ Ask the user what was said — their raw notes, pasted or dictated. Then:
 1. **Record the answers** under each question, in the boss's words as far as the notes allow. Mark
    anything the user is reconstructing from memory. If the conversation happened with no prep, make
    the file now and write "not made" in the prediction cells — never backfill them. A question
-   that wasn't asked, or has no note, gets "not asked" — don't fill it from other answers.
+   that wasn't asked, or has no note, gets "no answer recorded" and "—" under Match — don't fill it
+   from other answers.
 2. **Score the predictions.** For each: matched, partly, or missed — and which direction. Then the
    read across them: where is the user's picture of how they're seen off, and is it off the same way
    as last time? A confident prediction that missed is the most valuable line in the file.
@@ -89,8 +94,9 @@ Ask the user what was said — their raw notes, pasted or dictated. Then:
 
 **Skipping a quarter** is the user's call, made out loud. If they say skip: keep the date in the
 row's *Last done* cell and add a note after it — "2026-06-16 (skipped 2026-09-10: <their reason>)",
-the second date being today. Ask how long to push it; move *Next due* forward from its current value
-by what they say, 6 weeks at most (6 if they don't say). Say what was lost. Never move the date
+the second date being today. Ask how long to push it; move *Next due* forward by what they say, in weeks ("a month" is
+4), 6 at most (6 if they don't say) — counted from its current value, or from today if that is
+already past. Say what was lost. Never move the date
 without being told to.
 
 ## Rules
